@@ -70,7 +70,7 @@ Controller계층과 Service 계층이 서로 Mapper에만 의존하여 서로를
 
 ### 추가
 
-[Contoller -> Service 데이터 전달 방식에 대한 답변들](https://www.inflearn.com/questions/357907/dto-%EC%9D%98-entity-%EB%B3%80%EA%B2%BD%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9C%84%EC%B9%98%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A0%A4%EC%9A%94)
+[Dto, Entity 사용 및 변환에 대한 답변들](https://www.inflearn.com/questions/357907/dto-%EC%9D%98-entity-%EB%B3%80%EA%B2%BD%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9C%84%EC%B9%98%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A0%A4%EC%9A%94)
 
-[Contoller -> Service 데이터 전달 참고 블로그](https://kafcamus.tistory.com/12)
+[Contoller -> Service 데이터 전달에 관한 참고 블로그](https://kafcamus.tistory.com/12)
 
