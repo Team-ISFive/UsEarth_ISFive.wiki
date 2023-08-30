@@ -9,6 +9,8 @@ Controller에서 Service 계층으로 데이터를 전달 할 때 어떻게 전�
 3. Contoller가 받은 Dto를 Contoller에서 Service용 Dto로 바꿔서 전달
 4. Contoller가 받은 Dto를 Mapper를 통해 Service용 Dto로 바꿔서 전달
 
+<br>
+
 ## Contoller가 받은 DTO를 Service 계층에 바로 전달 허용
 
 해당 방식을 이용하면 Contoller에서 받은 데이터와 Service에서 전달할 데이터가 일치 한다면 추가적인 DTO를 구현하지 않고 전송 할수 있다.
@@ -16,6 +18,8 @@ Controller에서 Service 계층으로 데이터를 전달 할 때 어떻게 전�
 하지만 컨트롤러와 서비스가 DTO를 통해 강한 결합을 가지게 된다는 것과
 
 Validaion과 관련된 코드가 Service 계층에 존재하게 되어 Layer에 따른 역할이 분리 되지 않는 다는 의견(요청 데이터 검증코드는 Controller 계층에서 끝나야 함)이 나왔다.
+
+<br>
 
 ## Contoller가 받은 Dto를 Contoller에서 Entity 바꿔서 전달 허용
 
@@ -27,6 +31,8 @@ Validaion과 관련된 코드가 Service 계층에 존재하게 되어 Layer에 
 
 OSIV를 사용한다면 View에서 지연로딩을 통해 편하게 데이터를 가져올 수 있는 장점도 있지만, 데이터베이스 커넥션을 오래 가지고 있기 때문에 성능상 단점도 있다.
 
+<br>
+
 ## Contoller가 받은 Dto를 Contoller에서 Service용 Dto로 바꿔서 전달
 
 해당방식을 이용하면 2번에서 언급한 Contoller에서 지연로딩를 할 일이 애초에 없애기 때문에 안전하다. 
@@ -34,6 +40,8 @@ OSIV를 사용한다면 View에서 지연로딩을 통해 편하게 데이터를
 단점은 Serivce에서 사용하는 DTO를 추가적으로 만들어야 하기 때문에 시간비용이 발생하고 코드의 복잡함을 발생 시킬 수 있다.
 
 또한 Controller 계층 에서 Service DTO를 의존하기 때문에 의존성이 완전히 제거된 것도 아니다.
+
+<br>
 
 ## Contoller가 받은 Dto를 Mapper를 통해 Service용 Dto로 바꿔서 전달
 
