@@ -6,3 +6,5 @@
 [좋아요 기능 개선 과정](https://github.com/Team-ISFive/UsEarth_ISFive/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B3%BC%EC%A0%95)
 
 [연관관계가 연쇄적으로 걸려있는 데이터를 어떻게 가져올 것인가](https://github.com/Team-ISFive/UsEarth_ISFive/wiki/%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%EA%B0%80-%EC%97%B0%EC%87%84%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B1%B8%EB%A0%A4%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B0%80%EC%A0%B8%EC%98%AC-%EA%B2%83%EC%9D%B8%EA%B0%80)
+
+[Contoller -> Service 데이터 전달](https://github.com/Team-ISFive/UsEarth_ISFive/wiki/Controller%EC%97%90%EC%84%9C-Service%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%A0%84%EB%8B%AC-%ED%95%A0-%EB%95%8C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%84%EB%8B%AC-%ED%95%A0-%EA%B2%83%EC%9D%B8%EA%B0%80)
