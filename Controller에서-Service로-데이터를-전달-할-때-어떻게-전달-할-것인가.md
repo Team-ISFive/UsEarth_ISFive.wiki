@@ -53,6 +53,9 @@ Controller계층과 Service 계층이 서로 Mapper에만 의존하여 서로를
 실제로 프로젝트를 할 때 프로젝트의 크기와 상황에 맞춰서 적절한 방법을 선택하는게 좋다고 생각한다.
 
 
+<br>
+<br>
+## 추가
 [Contoller -> Service 데이터 전달 방식에 대한 답변들](https://www.inflearn.com/questions/357907/dto-%EC%9D%98-entity-%EB%B3%80%EA%B2%BD%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9C%84%EC%B9%98%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A0%A4%EC%9A%94)
 
 
